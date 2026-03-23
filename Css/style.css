@@ -1,0 +1,67 @@
+.navbar {
+  background-color: #e5c392;
+}
+
+a {
+  color: #000000;
+}
+
+.masodik {
+  background-color: #f6debc;
+}
+
+.harmadik {
+  background-color: #e5c392;
+}
+
+.negyedik {
+  background-color: #f6debc;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.negyedikszin {
+  background-color: #f6debc;
+}
+
+.card {
+  background-color: #e5c392;
+}
+.card2{
+  background-color:  #e5c392;
+}
+
+.btn {
+  background-color: #110a00 !important;
+}
+
+.utolso {
+  background-color: #e5c392;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.utolsocard {
+  background-color: #e5c392;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.forrasok{
+  text-align: left;
+  background-color: #e5c392;
+  font-size: large;
+  font-weight: bold;
+  margin: auto;
+  padding: 5px;
+} 
+
+.forrasok2{
+  background-color: #f6debc;
+  font-size: large;
+  font-weight: bold;
+  margin: auto;
+  padding: 5px;
+  text-align: center;
+
+}
